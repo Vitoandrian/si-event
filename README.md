@@ -1,5 +1,5 @@
 <div align="center">
-
+<img src="logo-si-event.png" width="220" alt="Logo SI-EVENT">
 # SI-EVENT
 
 ### Sistem Informasi Event Mahasiswa
