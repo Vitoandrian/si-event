@@ -79,4 +79,6 @@ Membangun sistem informasi event yang terpusat, praktis, dan mudah digunakan unt
 
 **SI-EVENT — Discover Events, Create Experiences.**
 
+Dikembangkan oleh **Vitoandrian**
+
 </div>
