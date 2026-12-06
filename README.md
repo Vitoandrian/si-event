@@ -44,6 +44,15 @@ Platform ini dirancang untuk memudahkan mahasiswa memperoleh informasi kegiatan,
   <img src="login.png" width="100%" alt="Halaman Login SI-EVENT">
 </p>
 
+### Detail Event
+![Detail Event](./Detail%20Event..png)
+
+### Dashboard Penyelenggara
+![Dashboard Penyelenggara](./Dashboard%20Penyelenggara.png)
+
+### Dashboard Admin
+![Dashboard Admin](./Dashboard%20Admin.png)
+
 ## 🛠️ Tech Stack
 
 | Technology | Usage |
