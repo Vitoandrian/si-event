@@ -10,7 +10,7 @@ Platform digital untuk menemukan, menjelajahi, dan mendaftar berbagai kegiatan m
 
 **Discover Events · Join Activities · Create Experiences**
 
-</div>
+</div>  
 
 ---
 
@@ -29,6 +29,14 @@ Platform ini dirancang untuk memudahkan mahasiswa memperoleh informasi kegiatan,
 - 📅 **Event Management** — Pengelolaan kegiatan oleh penyelenggara.
 - ✅ **Attendance Management** — Pemeriksaan kehadiran peserta.
 - 📊 **Dashboard & Reports** — Ringkasan data dan laporan kegiatan.
+
+## 🖥️ Tampilan Aplikasi
+
+### Halaman Beranda
+
+<p align="center">
+  <img src="beranda.png" width="100%" alt="Halaman Beranda SI-EVENT">
+</p>
 
 ## 🛠️ Tech Stack
 
