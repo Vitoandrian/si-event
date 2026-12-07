@@ -1,0 +1,47 @@
+# ==============================
+# DEPENDENCIES
+# ==============================
+frontend/node_modules/
+frontend/dist/
+frontend/dist-ssr/
+backend/vendor/
+
+# ==============================
+# KONFIGURASI DATABASE DAN RAHASIA
+# ==============================
+backend/config/database.php
+.env
+.env.*
+!.env.example
+
+# ==============================
+# LOG DAN FILE SEMENTARA
+# ==============================
+*.log
+npm-debug.log*
+yarn-debug.log*
+pnpm-debug.log*
+*.tmp
+*.bak
+
+# ==============================
+# EDITOR
+# ==============================
+.vscode/*
+!.vscode/extensions.json
+.idea/
+
+# ==============================
+# SISTEM OPERASI
+# ==============================
+.DS_Store
+Thumbs.db
+
+# ==============================
+# FILE LOKAL
+# ==============================
+config.local.php
+
+# FILE PENGUJIAN DAN UPLOAD LOKAL
+backend/test_db.php
+backend/uploads/
